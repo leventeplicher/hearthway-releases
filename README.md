@@ -1,27 +1,30 @@
-# Hearthway – letöltések
+# Hearthway – downloads
 
-A Hearthway macOS-alkalmazás, amely Windows-os Steam-játékokat futtat Apple Silicon Macen: saját Wine-motorral (a CrossOver 26.3.0 nyílt forrásából fordítva), az Apple D3DMetal rétegével és a Steam Windows-os kliensével.
+**English** · [Magyar](README.hu.md)
 
-**Weboldal:** https://hearthway-app.vercel.app
+Hearthway is a macOS app that runs Windows Steam games on an Apple Silicon Mac, with its own Wine engine (built from the open CrossOver 26.3.0 source), Apple's D3DMetal layer and the Windows Steam client.
 
-## Letöltés
+**Website:** https://hearthway-app.vercel.app
 
-A legfrissebb kiadás: [Releases → Latest](https://github.com/leventeplicher/hearthway-releases/releases/latest).
+## Download
 
-- **Követelmények:** Apple Silicon Mac (M1 vagy újabb), macOS 15 vagy újabb, Rosetta 2.
-- **Nem notarizált:** az appot az Apple nem hitelesítette. Az első megnyitási kísérlet után a Rendszerbeállítások → Adatvédelem és biztonság alatt engedélyezd a megnyitását.
-- **D3DMetal:** a Game Porting Toolkitet az Apple oldaláról magad töltöd le (ingyenes Apple-fiók kell hozzá), a Hearthway csak importálja. Az Apple D3DMetal nem része a Hearthway-nek.
+The newest release: [Releases → Latest](https://github.com/leventeplicher/hearthway-releases/releases/latest).
 
-## Forráskód
+- **Requirements:** an Apple Silicon Mac (M1 or later), macOS 15 or later, Rosetta 2.
+- **Language:** the interface is in English; Hungarian is in Settings → General.
+- **Not notarized:** Apple hasn't notarized the app. After your first attempt to open it, allow it under System Settings → Privacy & Security.
+- **D3DMetal:** you download the Game Porting Toolkit yourself from Apple (a free Apple account is required), and Hearthway only imports it. Apple's D3DMetal is not part of Hearthway.
 
-Minden kiadás mellett ott a beépített Wine-motor teljes forrása (`…-engine-source.tar.gz`):
+## Source code
 
-- a változatlan CrossOver-forrás;
-- a build-szkriptek és a Hearthway javításai;
-- a beépített könyvtárak licencei és forrásai (`Engine/THIRD_PARTY.md`).
+Every release comes with the full source of the bundled Wine engine (`Hearthway-engine-source-cx-<version>.tar.gz`):
 
-A Wine és a javítások licence LGPL 2.1 vagy újabb.
+- the unmodified CrossOver source;
+- the build scripts and Hearthway's patches;
+- the licences and sources of the bundled libraries (`Engine/THIRD_PARTY.md`).
 
-## Jogi megjegyzés
+Wine and the patches are licensed under the LGPL 2.1 or later.
 
-Független projekt; nem kapcsolódik a Valve-hoz, az Apple-höz, a CodeWeavershez, a Microsofthoz, a Sonyhoz, és a játékok kiadóihoz sem. Az említett védjegyek a tulajdonosaiké.
+## Legal
+
+An independent project, not affiliated with Valve, Apple, CodeWeavers, Microsoft, Sony or the games' publishers. Trademarks belong to their owners.
